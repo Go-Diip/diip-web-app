@@ -1,0 +1,329 @@
+body {
+  margin: 0;
+}
+@font-face {
+  font-family: Diip Avenir;
+  src: url("/fonts/AvenirNext/AvenirNextLTPro-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Diip Avenir;
+  src: url("/fonts/AvenirNext/AvenirNextLTPro-Demi.otf") format("opentype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: Diip Avenir;
+  src: url("/fonts/AvenirNext/AvenirNextLTPro-It.otf") format("opentype");
+  font-style: italic;
+  font-display: swap;
+}
+.diip-studio {
+  --paper: #faf9f7;
+  --ink: #19191f;
+  --muted: #53545d;
+  --line: #d7d7d9;
+  --blue: #001ef5;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.55 "Diip Avenir", Arial, sans-serif;
+  letter-spacing: normal;
+  text-align: left;
+}
+.diip-studio *,
+.diip-studio *::before,
+.diip-studio *::after {
+  box-sizing: border-box;
+}
+.diip-wrap {
+  width: min(90%, 84rem);
+  margin-inline: auto;
+}
+.diip-studio :is(h1, h2, h3, p) {
+  margin: 0;
+  font-family: inherit;
+  color: inherit;
+}
+.diip-studio :is(h1, h2, h3) {
+  font-weight: 600;
+}
+.diip-studio em {
+  font-weight: 400;
+}
+.diip-studio a {
+  color: inherit;
+  text-decoration: none;
+}
+.diip-studio a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 5px;
+}
+.diip-studio img {
+  display: block;
+  max-width: 100%;
+}
+.diip-header,
+.diip-header nav,
+.diip-footer .diip-wrap {
+  display: flex;
+  align-items: center;
+}
+.diip-header {
+  min-height: 5.6rem;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+.diip-wordmark {
+  width: 3.2rem;
+  height: auto;
+}
+.diip-header .diip-wordmark {
+  filter: brightness(0);
+}
+.diip-header nav {
+  gap: clamp(1rem, 3vw, 2.7rem);
+  font-size: 1rem;
+  font-weight: 600;
+}
+.diip-header nav a,
+.diip-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.diip-header nav a:hover,
+.diip-footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.diip-pill {
+  border: 1px solid var(--ink);
+  border-radius: 3rem;
+  padding: 0.45rem 1.2rem;
+}
+.diip-skip {
+  position: fixed;
+  z-index: 10;
+  top: 0;
+  left: 1rem;
+  padding: 1rem;
+  background: white;
+  transform: translateY(-130%);
+}
+.diip-skip:focus {
+  transform: none;
+}
+.diip-hero {
+  display: grid;
+  grid-template-columns: 1.04fr 1fr;
+  gap: 4%;
+  align-items: center;
+  padding-block: clamp(2.4rem, 5vw, 5rem);
+}
+.diip-kicker,
+.diip-sector {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.diip-intro .diip-kicker,
+.diip-about .diip-kicker {
+  color: var(--blue);
+}
+.diip-studio h1 {
+  font-size: clamp(3.1rem, 6.15vw, 6.4rem);
+  letter-spacing: -0.071em;
+  line-height: 0.99;
+  margin-block: 1.55rem;
+}
+.diip-intro em {
+  color: var(--blue);
+}
+.diip-studio .diip-lead {
+  max-width: 26rem;
+  font-size: clamp(1rem, 1.35vw, 1.2rem);
+  color: var(--muted);
+}
+.diip-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3rem;
+  min-height: 48px;
+  margin-top: 1.7rem;
+  padding: 0.8rem 1.55rem;
+  font-weight: 600;
+}
+.diip-studio .diip-button {
+  background: var(--blue);
+  color: white;
+}
+.diip-studio .diip-button:hover {
+  background: #131681;
+}
+.diip-art {
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background: #e7e4fb;
+}
+.diip-art img {
+  width: 100%;
+  height: auto;
+}
+.diip-studio section[id] {
+  scroll-margin-block-start: 1rem;
+}
+.diip-work {
+  padding-block: clamp(2.3rem, 4vw, 4rem) clamp(4rem, 7vw, 7rem);
+  border-top: 1px solid var(--line);
+}
+.diip-studio h2 {
+  font-size: clamp(2.6rem, 4.5vw, 4.8rem);
+  line-height: 1.03;
+  letter-spacing: -0.065em;
+}
+.diip-work h2 span,
+.diip-about h2 span {
+  color: var(--blue);
+}
+.diip-projects {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2.2vw, 2.2rem);
+  margin-top: clamp(1.7rem, 3.2vw, 3.3rem);
+}
+.diip-project-image {
+  overflow: hidden;
+  border-radius: 0.4rem;
+}
+.diip-project-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.24;
+  object-fit: cover;
+}
+.diip-studio .diip-sector {
+  color: var(--muted);
+  margin: 1.2rem 0 0.3rem;
+}
+.diip-studio h3 {
+  font-size: clamp(1.5rem, 2.35vw, 2.35rem);
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+.diip-projects article > p:not(.diip-sector),
+.diip-services p {
+  color: var(--muted);
+  margin-top: 0.65rem;
+}
+.diip-studio .diip-text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 0.23em;
+}
+.diip-about {
+  background: #eeedf4;
+  padding-block: clamp(3.5rem, 7.3vw, 7rem);
+}
+.diip-about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+}
+.diip-about h2 {
+  margin: 1rem 0 1.5rem;
+}
+.diip-about-copy {
+  max-width: 26rem;
+}
+.diip-services > div {
+  padding: 1.4rem 0;
+  border-top: 1px solid #c9c8d0;
+}
+.diip-services > div:first-child {
+  padding-top: 0.9rem;
+}
+.diip-services > div:last-child {
+  padding-bottom: 0;
+}
+.diip-services h3 {
+  font-size: 1.5rem;
+}
+.diip-contact {
+  padding-block: clamp(3.5rem, 7vw, 7rem);
+  background: var(--blue);
+  color: white;
+}
+.diip-contact h2 {
+  margin: 1rem 0;
+  font-size: clamp(3.25rem, 7vw, 7rem);
+}
+.diip-contact a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: clamp(1.3rem, 2.1vw, 2rem);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.21em;
+}
+.diip-footer {
+  background: #17171d;
+  color: white;
+}
+.diip-footer .diip-wrap {
+  min-height: 6rem;
+  gap: 1rem;
+  font-size: 0.875rem;
+}
+.diip-footer a {
+  margin-left: auto;
+}
+@media (max-width: 730px) {
+  .diip-wrap {
+    width: min(90%, 36rem);
+  }
+  .diip-header {
+    min-height: 4.6rem;
+  }
+  .diip-header nav {
+    font-size: 0.9rem;
+    gap: 0.9rem;
+  }
+  .diip-pill {
+    padding: 0.35rem 0.9rem;
+  }
+  .diip-wordmark {
+    width: 2.7rem;
+  }
+  .diip-hero,
+  .diip-about-grid,
+  .diip-projects {
+    grid-template-columns: 1fr;
+  }
+  .diip-hero {
+    gap: 2rem;
+    padding-block: 2.3rem;
+  }
+  .diip-studio h1 {
+    font-size: clamp(3.45rem, 11.8vw, 5.3rem);
+    margin: 1.2rem 0;
+  }
+  .diip-art img {
+    aspect-ratio: 1.16;
+    object-fit: cover;
+    object-position: center;
+  }
+  .diip-projects {
+    gap: 2rem;
+  }
+  .diip-about-grid {
+    gap: 2rem;
+  }
+}
