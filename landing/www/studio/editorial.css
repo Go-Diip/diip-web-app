@@ -223,6 +223,16 @@ h1 em {
   --panel: #f3dda8;
   --type: #46241f;
 }
+.chile {
+  --panel: #421523;
+  --type: #fff3ef;
+}
+.chile .art {
+  background: #d7c7c4;
+}
+.chile .art img {
+  object-fit: contain;
+}
 .project-copy {
   display: flex;
   flex-direction: column;
@@ -462,5 +472,22 @@ footer {
   }
   nav a {
     font-size: 0.86rem;
+  }
+}
+
+@media (max-width: 29rem) {
+  .work-bar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .switcher {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+@media (max-width: 22rem) {
+  .switcher {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
