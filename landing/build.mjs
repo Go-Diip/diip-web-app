@@ -1,5 +1,5 @@
 import assert from "node:assert/strict"
-import { readFileSync, existsSync } from "node:fs"
+import { cpSync, readFileSync, existsSync } from "node:fs"
 import { resolve } from "node:path"
 
 const directory = resolve("www")
@@ -20,6 +20,7 @@ const organization = JSON.parse(
 assert.equal(organization.legalName, "DIIP LLC")
 assert.ok(home.includes('href="mailto:' + organization.email + '"'))
 assert.ok(existsSync(resolve(directory, "studio/social.jpg")))
+cpSync(directory, resolve("dist"), { recursive: true })
 console.log(
   "Static site assets, organization data, contact and navigation verified."
 )
