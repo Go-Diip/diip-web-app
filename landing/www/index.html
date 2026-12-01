@@ -19,7 +19,10 @@
       content="DIIP LLC designs and builds websites, web applications and online stores. Explore selected work and contact the studio."
     />
     <meta property="og:url" content="https://godiip.com/" />
-    <meta property="og:image" content="https://godiip.com/studio/social.jpg" />
+    <meta
+      property="og:image"
+      content="https://godiip.com/studio/diip-work.jpg"
+    />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -36,173 +39,165 @@
       content="Diip digital product design and development studio"
     />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#faf9f7" />
+    <meta name="theme-color" content="#fafaf8" />
     <link rel="icon" href="/studio/favicon.png" />
-    <link rel="stylesheet" href="/studio/site.css" />
+    <link rel="stylesheet" href="/studio/editorial.css" />
   </head>
-  <body>
-    <div class="diip-studio" id="top">
-      <a class="diip-skip" href="#main">Skip to content</a>
-      <header class="diip-wrap diip-header">
-        <a href="#top" aria-label="Diip home"
-          ><img
-            class="diip-wordmark"
-            src="/studio/wordmark.svg"
-            width="58"
-            height="40"
-            alt="Diip"
-        /></a>
-        <nav aria-label="Main navigation">
-          <a href="#work">Work</a><a href="#studio">Studio</a
-          ><a class="diip-pill" href="#contact">Get in touch</a>
-        </nav>
-      </header>
-      <main id="main">
-        <section class="diip-wrap diip-hero" aria-labelledby="hero-title">
-          <div class="diip-intro">
-            <p class="diip-kicker">Design &amp; development studio</p>
-            <h1 id="hero-title">
-              Digital products<br />that <em>deeply</em><br />connect.
-            </h1>
-            <p class="diip-lead">
-              We’re Diip, a boutique studio designing and building websites, web
-              applications and online stores.
-            </p>
-            <a class="diip-button" href="#work">Explore our work</a>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap masthead">
+      <a class="logo" href="#top" aria-label="Diip home"
+        ><img src="/studio/wordmark.svg" width="58" height="40" alt="Diip"
+      /></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#studio">Studio</a
+        ><a class="contact-link" href="#contact">Get in touch</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="wrap intro" aria-labelledby="heading">
+        <div>
+          <p class="eyebrow">Independent digital studio</p>
+          <h1 id="heading">
+            Digital products<br />that <em>deeply</em> connect.
+          </h1>
+        </div>
+        <p class="intro-note">
+          We’re Diip. We design and build websites, apps and online stores for
+          the people on the other side of the screen.
+        </p>
+      </section>
+      <section class="wrap work" id="work" aria-labelledby="work-title">
+        <div class="work-bar">
+          <h2 id="work-title">Selected work</h2>
+          <div class="switcher" hidden aria-label="Choose a project">
+            <button type="button" aria-controls="banh-mi">Banh Mi</button
+            ><button type="button" aria-controls="jb-visuals">JB Visuals</button
+            ><button type="button" aria-controls="livekuna">LiveKuna</button>
           </div>
-          <div class="diip-art">
-            <img src="/studio/fold.webp" width="1000" height="918" alt="" />
-          </div>
-        </section>
-        <section
-          class="diip-wrap diip-work"
-          id="work"
-          aria-labelledby="work-title"
-        >
-          <h2 id="work-title">Selected work<span>.</span></h2>
-          <div class="diip-projects">
-            <article>
-              <div class="diip-project-image">
-                <img
-                  src="/studio/banhmi.webp"
-                  alt="Banh Mi’s red and black restaurant website displayed across mobile screens."
-                  width="750"
-                  height="851"
-                  loading="lazy"
-                />
-              </div>
-              <p class="diip-sector">Food &amp; hospitality</p>
+        </div>
+        <article id="banh-mi" class="project banh">
+          <div class="project-copy">
+            <p class="eyebrow">Food &amp; hospitality</p>
+            <div>
               <h3>Banh Mi</h3>
               <p>
-                A mobile-first restaurant website that brings the menu, the food
-                and the story behind the kitchen into one place.
+                A restaurant’s story, told through its food. A mobile-first site
+                built around the menu and the people behind it.
               </p>
-            </article>
-            <article>
-              <div class="diip-project-image">
-                <img
-                  src="/studio/jbvisuals.webp"
-                  alt="The JB Visuals portfolio displaying an architectural rendering on a desktop monitor."
-                  width="750"
-                  height="851"
-                  loading="lazy"
-                />
-              </div>
-              <p class="diip-sector">Architecture &amp; interiors</p>
+            </div>
+          </div>
+          <div class="art">
+            <img
+              src="/studio/banhmi.webp"
+              width="750"
+              height="851"
+              alt="Banh Mi’s menu, food photography and dining room across a series of mobile screens."
+              fetchpriority="high"
+            />
+          </div>
+        </article>
+        <article id="jb-visuals" class="project jb">
+          <div class="project-copy">
+            <p class="eyebrow">Architecture &amp; interiors</p>
+            <div>
               <h3>JB Visuals</h3>
               <p>
-                An image-led portfolio that gives architectural renderings room
-                to breathe and lets visitors explore the studio’s work.
+                An architectural portfolio that puts light, materials and space
+                at the center of each project.
               </p>
-              <a class="diip-text-link" href="https://www.jbvisuals.co/"
-                >Visit JB Visuals</a
-              >
-            </article>
-            <article>
-              <div class="diip-project-image">
-                <img
-                  src="/studio/livekuna.webp"
-                  alt="LiveKuna’s colorful superfood range on its desktop and mobile website."
-                  width="379"
-                  height="430"
-                  loading="lazy"
-                />
-              </div>
-              <p class="diip-sector">Consumer goods</p>
+              <a href="https://www.jbvisuals.co/">Visit JB Visuals</a>
+            </div>
+          </div>
+          <div class="art">
+            <img
+              src="/studio/jbvisuals.webp"
+              width="750"
+              height="851"
+              loading="lazy"
+              alt="JB Visuals’ portfolio on a desktop monitor, featuring a sunlit interior with arched windows."
+            />
+          </div>
+        </article>
+        <article id="livekuna" class="project kuna">
+          <div class="project-copy">
+            <p class="eyebrow">Food &amp; consumer goods</p>
+            <div>
               <h3>LiveKuna</h3>
               <p>
-                A product discovery experience that helps shoppers explore
-                superfood snacks, find recipes and see where to buy.
+                A place to discover superfood snacks, explore recipes and find
+                the products on store shelves.
               </p>
-              <a class="diip-text-link" href="https://www.livekuna.com/"
-                >Visit LiveKuna</a
-              >
-            </article>
-          </div>
-        </section>
-        <section class="diip-about" id="studio" aria-labelledby="studio-title">
-          <div class="diip-wrap diip-about-grid">
-            <div>
-              <p class="diip-kicker">The studio</p>
-              <h2 id="studio-title">
-                Design meets<br />development<span>.</span>
-              </h2>
-              <p class="diip-about-copy">
-                DIIP LLC is an independent digital product studio based in the
-                United States. Our designers and developers work together from
-                the first prototype through launch.
-              </p>
-            </div>
-            <div class="diip-services">
-              <div>
-                <h3>Product design</h3>
-                <p>
-                  We map the paths people take through a product, prototype the
-                  key screens and turn the design into a consistent interface.
-                </p>
-              </div>
-              <div>
-                <h3>Websites &amp; applications</h3>
-                <p>
-                  We design and develop websites and custom web applications
-                  around the people who use them and the teams that maintain
-                  them.
-                </p>
-              </div>
-              <div>
-                <h3>E-commerce</h3>
-                <p>
-                  We build storefronts that help shoppers compare products,
-                  choose what fits and move through checkout on any screen.
-                </p>
-              </div>
+              <a href="https://www.livekuna.com/">Visit LiveKuna</a>
             </div>
           </div>
-        </section>
-        <section
-          class="diip-contact"
-          id="contact"
-          aria-labelledby="contact-title"
-        >
-          <div class="diip-wrap">
-            <p class="diip-kicker">Contact</p>
-            <h2 id="contact-title">Ready to go <em>diip?</em></h2>
-            <p>Tell us what you’re working on.</p>
+          <div class="art">
+            <img
+              src="/studio/livekuna.webp"
+              width="379"
+              height="430"
+              loading="lazy"
+              alt="LiveKuna’s product range presented on its mobile and desktop website."
+            />
+          </div>
+        </article>
+      </section>
+      <section class="wrap studio" id="studio" aria-labelledby="studio-title">
+        <div class="studio-lead">
+          <p class="eyebrow">The studio</p>
+          <h2 id="studio-title">
+            From the first sketch<br />to the final build.
+          </h2>
+          <p>
+            DIIP LLC is an independent digital product studio based in the
+            United States. Our designers and developers work together from the
+            first prototype through launch.
+          </p>
+        </div>
+        <div class="services">
+          <div>
+            <h3>Product design</h3>
+            <p>
+              User journeys, interface design and prototypes that let you try a
+              product before it’s built.
+            </p>
+          </div>
+          <div>
+            <h3>Websites &amp; applications</h3>
+            <p>
+              Brand websites and custom web apps designed around the people who
+              use them and the teams who run them.
+            </p>
+          </div>
+          <div>
+            <h3>E-commerce</h3>
+            <p>
+              Storefronts that help shoppers discover products, compare options
+              and check out on any screen.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+          <p class="eyebrow">Contact the studio</p>
+          <div class="contact-row">
+            <h2 id="contact-title">What are you<br /><em>working on?</em></h2>
             <a href="mailto:hello@godiip.com">hello@godiip.com</a>
           </div>
-        </section>
-      </main>
-      <footer class="diip-footer">
-        <div class="diip-wrap">
-          <img
-            class="diip-wordmark"
-            src="/studio/wordmark.svg"
-            width="58"
-            height="40"
-            alt="Diip"
-          /><span>© 2026 DIIP LLC</span><a href="#top">Back to top</a>
         </div>
-      </footer>
-    </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <img
+          src="/studio/wordmark.svg"
+          width="58"
+          height="40"
+          alt="Diip"
+        /><span>© 2026 DIIP LLC</span><a href="#top">Back to top</a>
+      </div>
+    </footer>
+    <script src="/studio/projects.js" defer></script>
   </body>
 </html>
