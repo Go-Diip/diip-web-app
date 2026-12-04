@@ -1,0 +1,90 @@
+@font-face {
+  font-family: Avenir;
+  src: url("/fonts/AvenirNext/AvenirNextLTPro-Regular.otf") format("opentype");
+  font-display: swap;
+}
+@font-face {
+  font-family: Avenir;
+  src: url("/fonts/AvenirNext/AvenirNextLTPro-Demi.otf") format("opentype");
+  font-weight: 600;
+  font-display: swap;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: #101010;
+  color: #fff;
+  font: 1rem/1.5 Avenir, sans-serif;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("/studio/gradient.png") center / clamp(43rem, 108vw, 103rem)
+    auto no-repeat;
+  filter: blur(16px);
+  opacity: 0.5;
+}
+header {
+  width: min(calc(100% - 3rem), 84rem);
+  margin-inline: auto;
+  min-height: clamp(4.5rem, 8vw, 6.25rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+}
+a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 5px;
+}
+.contact {
+  padding: 0.55rem 1.2rem;
+  border: 1px solid #fff;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.contact:hover {
+  background: #fff;
+  color: #101010;
+}
+main {
+  display: grid;
+  place-content: center;
+  gap: 1.75rem;
+  text-align: center;
+  padding: 1rem 1.5rem clamp(5rem, 13vh, 10rem);
+}
+h1 {
+  max-width: 12ch;
+  margin: 0 auto;
+  font-size: clamp(2.5rem, 7.3vw, 6rem);
+  font-weight: 600;
+  line-height: 1.06;
+}
+h1 span {
+  font-weight: 400;
+  -webkit-text-stroke: 1px #fff;
+  color: transparent;
+}
+p {
+  margin: 0;
+  color: #f7fbffd9;
+  text-transform: uppercase;
+  letter-spacing: 0.27em;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
